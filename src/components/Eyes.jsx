@@ -2,9 +2,9 @@ import React from 'react'
 
 const Eyes = () => {
   return (
-    <div>
+    <section className="eyes w-full h-screen ">
       
-    </div>
+    </section>
   )
 }
 
